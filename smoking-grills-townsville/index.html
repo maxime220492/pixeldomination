@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smokin' &amp; Grillin' Townsville | Authentic American BBQ &amp; Burgers</title>
+  <meta name="description" content="Slow-smoked American BBQ in Townsville. Beef brisket &amp; pulled pork burgers, loaded chips, wings, pork belly bites and dogs. Shops in Deeragun &amp; Hermit Park, plus mobile catering vans for events. Order online or call to order." />
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Smokin' &amp; Grillin' Townsville | Authentic American BBQ" />
+  <meta property="og:description" content="Low &amp; slow American BBQ in Townsville. Brisket &amp; pulled pork burgers, loaded chips, wings &amp; dogs. Shops + mobile catering vans. Order online or call." />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:image" content="images/social-share.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured data for Google: helps the business show up in local search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Smokin' & Grillin' Townsville",
+    "servesCuisine": "American BBQ",
+    "telephone": "+61747533778",
+    "priceRange": "$$",
+    "url": "https://smokingrillintownsville.com.au/",
+    "sameAs": [
+      "https://www.facebook.com/AmericanBBQTownsville/",
+      "https://www.instagram.com/smokinandgrillin_tsv/"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Woodlands Shopping Village, 28 Palm Street",
+      "addressLocality": "Deeragun",
+      "addressRegion": "QLD",
+      "postalCode": "4818",
+      "addressCountry": "AU"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "17:00",
+        "closes": "20:30"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Sticky header with always-visible Order CTA -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-flame">🔥</span>
+        <span class="brand-text">Smokin' &amp; Grillin'<small>Townsville · American BBQ</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#story">Our Story</a>
+        <a href="#locations">Locations</a>
+        <a href="#catering">Catering</a>
+        <a href="tel:+61747533778" class="nav-call">📞 (07) 4753 3778</a>
+      </nav>
+      <a href="#order" class="btn btn-primary btn-order-header">Order Now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <!-- Drop a real hero photo at images/hero.jpg and it replaces the placeholder automatically -->
+    <img class="hero-photo" src="images/hero.jpg" alt="" loading="eager" onerror="this.remove()" />
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow" id="status-pill">Low &amp; Slow · Smoked Daily in Townsville</p>
+      <h1>Real American BBQ.<br />Smoked low &amp; slow.</h1>
+      <p class="hero-sub">
+        Tender beef brisket, hand-pulled pork, loaded chips and dirty dogs —
+        North Queensland's home of proper smoked BBQ for over 8 years.
+      </p>
+      <div class="hero-cta">
+        <a href="#order" class="btn btn-primary btn-lg">🛒 Order Online</a>
+        <a href="tel:+61747533778" class="btn btn-ghost btn-lg">📞 Call to Order</a>
+      </div>
+      <p class="hero-hours" id="hours-line">Open Tue–Sat · 5:00pm – 8:30pm · Deeragun &amp; Hermit Park</p>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="trust">
+    <div class="container trust-inner">
+      <div class="trust-item"><strong>12+ hrs</strong><span>Smoked low &amp; slow</span></div>
+      <div class="trust-item"><strong>2 Shops</strong><span>Deeragun &amp; Hermit Park</span></div>
+      <div class="trust-item"><strong>2 Food Vans</strong><span>Events across NQ</span></div>
+      <div class="trust-item"><strong>8+ Years</strong><span>Townsville favourite</span></div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section" id="menu">
+    <div class="container">
+      <h2 class="section-title">The Menu</h2>
+      <p class="section-lead">Burgers &amp; rolls come as a combo with small hot chips and a 375ml drink. Big flavours, fair prices.</p>
+
+      <div class="menu-grid">
+        <article class="menu-card featured">
+          <div class="dish-photo" data-emoji="🍔">
+            <img src="images/brisket-burger.jpg" alt="Beef Brisket Burger" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <span class="tag">Most Popular</span>
+            <h3>Beef Brisket Burger</h3>
+            <p>Slow-smoked beef brisket, Memphis BBQ sauce, cheese &amp; slaw. Combo with hot chips &amp; a drink.</p>
+            <span class="price">$27</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-photo" data-emoji="🍔">
+            <img src="images/pulled-pork-burger.jpg" alt="Pulled Pork Burger" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <h3>Pulled Pork Burger</h3>
+            <p>Hand-pulled smoked pork, BBQ sauce &amp; slaw. Combo with hot chips &amp; a drink.</p>
+            <span class="price">$26</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-photo" data-emoji="🥪">
+            <img src="images/brisket-roll.jpg" alt="Beef Brisket & Gravy Roll" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <h3>Beef Brisket &amp; Gravy Roll</h3>
+            <p>Smoked brisket with rich gravy on a soft roll. Combo with hot chips &amp; a drink.</p>
+            <span class="price">$23</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-photo" data-emoji="🥪">
+            <img src="images/pulled-pork-roll.jpg" alt="Pulled Pork & Gravy Roll" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <h3>Pulled Pork &amp; Gravy Roll</h3>
+            <p>Pulled pork &amp; gravy on a soft roll. Combo with hot chips &amp; a drink.</p>
+            <span class="price">$22</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-photo" data-emoji="🍟">
+            <img src="images/brisket-loaded-chips.jpg" alt="Brisket Loaded Chips" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <span class="tag tag-alt">Loaded</span>
+            <h3>Brisket Loaded Chips</h3>
+            <p>Hot chips piled with brisket, Memphis BBQ sauce, shredded cheddar, truffle aioli &amp; shallots.</p>
+            <span class="price">from $18</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-photo" data-emoji="🍟">
+            <img src="images/pulled-pork-loaded-chips.jpg" alt="Pulled Pork Loaded Chips" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <span class="tag tag-alt">Loaded</span>
+            <h3>Pulled Pork Loaded Chips</h3>
+            <p>Hot chips loaded with pulled pork, BBQ sauce, cheddar, truffle aioli &amp; shallots.</p>
+            <span class="price">from $18</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-photo" data-emoji="🥓">
+            <img src="images/pork-belly-bites.jpg" alt="Pork Belly Bites" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <h3>Pork Belly Bites</h3>
+            <p>Crispy, sticky smoked pork belly bites — the perfect share starter.</p>
+            <span class="price">market</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-photo" data-emoji="🍗">
+            <img src="images/chicken-wings.jpg" alt="Chicken Wings" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <h3>Chicken Wings</h3>
+            <p>Crispy smoked wings tossed in our house BBQ glaze.</p>
+            <span class="price">market</span>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="dish-photo" data-emoji="🌭">
+            <img src="images/dogs.jpg" alt="American Dogs & Chilli Dogs" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <h3>American Dogs &amp; Chilli Dogs</h3>
+            <p>Classic American-style hot dogs and loaded chilli dogs.</p>
+            <span class="price">market</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="menu-note">Prices shown are a guide and may vary — see the full live menu when you order.</p>
+
+      <div class="center">
+        <a href="#order" class="btn btn-primary btn-lg">See full menu &amp; order →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section-soft" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Straight off the Smoker</h2>
+      <p class="section-lead">Drop your best food &amp; van photos in and they'll appear here automatically.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-emoji="🍖"><img src="images/gallery-1.jpg" alt="Smoked BBQ" loading="lazy" onerror="this.remove()" /></div>
+        <div class="gallery-item" data-emoji="🔥"><img src="images/gallery-2.jpg" alt="On the smoker" loading="lazy" onerror="this.remove()" /></div>
+        <div class="gallery-item" data-emoji="🍔"><img src="images/gallery-3.jpg" alt="BBQ burger" loading="lazy" onerror="this.remove()" /></div>
+        <div class="gallery-item" data-emoji="🚚"><img src="images/gallery-4.jpg" alt="Food van" loading="lazy" onerror="this.remove()" /></div>
+        <div class="gallery-item" data-emoji="🍟"><img src="images/gallery-5.jpg" alt="Loaded chips" loading="lazy" onerror="this.remove()" /></div>
+        <div class="gallery-item" data-emoji="🥓"><img src="images/gallery-6.jpg" alt="Pork belly" loading="lazy" onerror="this.remove()" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section class="section section-dark" id="order">
+    <div class="container center">
+      <h2 class="section-title light">Hungry? Order in 2 taps.</h2>
+      <p class="section-lead light">Pickup or delivery online, or call us direct — we'll have it ready.</p>
+      <div class="order-cta">
+        <a href="https://www.ubereats.com/au/store/smokin-&-grillin/pS6dasFZUQuLvFvU0u4fCQ" target="_blank" rel="noopener" class="btn btn-primary btn-lg">🛵 Order on Uber Eats</a>
+        <a href="https://order.online/store/smokin-&-grillin-deeragun-26301809/" target="_blank" rel="noopener" class="btn btn-ghost-light btn-lg">🛒 Pickup / Delivery</a>
+        <a href="tel:+61747533778" class="btn btn-ghost-light btn-lg">📞 Call (07) 4753 3778</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="section" id="story">
+    <div class="container story-inner">
+      <div class="story-photo" data-emoji="🚚">
+        <img src="images/story.jpg" alt="The original Smokin' & Grillin' food van" loading="lazy" onerror="this.remove()" />
+      </div>
+      <div class="story-text">
+        <h2 class="section-title">Our Story</h2>
+        <p>It started over <strong>8 years ago</strong> with a single mobile food van and a serious love of low-and-slow American BBQ.</p>
+        <p>Word got around fast. Today Smokin' &amp; Grillin' is one of Townsville's favourite BBQ spots — with permanent shops and <strong>two fully-equipped food vans</strong> serving events right across North Queensland.</p>
+        <p>Same obsession with smoky flavour, generous portions and great service. Come taste why locals keep coming back.</p>
+        <a href="#locations" class="btn btn-primary">Find your nearest spot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATIONS -->
+  <section class="section section-soft" id="locations">
+    <div class="container">
+      <h2 class="section-title">Our Locations</h2>
+      <p class="section-lead">Two shops across Townsville — plus our food vans on the road for events.</p>
+
+      <div class="locations-grid">
+        <article class="location-card">
+          <h3>🏪 Deeragun Shop</h3>
+          <p class="loc-addr">Woodlands Shopping Village<br />28 Palm Street, Deeragun QLD 4818</p>
+          <p class="loc-line"><strong>Hours:</strong> Tue–Sat · 5:00pm – 8:30pm</p>
+          <p class="loc-line"><strong>Phone:</strong> <a href="tel:+61747533778">(07) 4753 3778</a></p>
+          <div class="loc-cta">
+            <a href="https://maps.google.com/?q=Smokin+Grillin+28+Palm+Street+Deeragun+QLD" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">🗺️ Directions</a>
+            <a href="#order" class="btn btn-primary btn-sm">Order</a>
+          </div>
+        </article>
+
+        <article class="location-card">
+          <h3>🏪 Hermit Park Shop</h3>
+          <p class="loc-addr">Shop 3, 192 Charters Towers Road<br />Hermit Park QLD 4812</p>
+          <p class="loc-line"><strong>Hours:</strong> Tue–Sun · 3:00pm – 8:00pm</p>
+          <p class="loc-line"><strong>Phone:</strong> <a href="tel:+61747533778">(07) 4753 3778</a></p>
+          <div class="loc-cta">
+            <a href="https://maps.google.com/?q=Smokin+Grillin+192+Charters+Towers+Road+Hermit+Park+QLD" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">🗺️ Directions</a>
+            <a href="#order" class="btn btn-primary btn-sm">Order</a>
+          </div>
+        </article>
+
+        <article class="location-card">
+          <h3>🚚 Mobile Food Vans</h3>
+          <p class="loc-addr">Two food vans servicing markets, festivals &amp; private events right across North Queensland.</p>
+          <p class="loc-line"><strong>Book us</strong> for your next function or event.</p>
+          <div class="loc-cta">
+            <a href="#catering" class="btn btn-ghost btn-sm">Catering</a>
+            <a href="tel:+61747533778" class="btn btn-primary btn-sm">Enquire</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="map-wrap">
+        <iframe
+          title="Map to Smokin' & Grillin' Townsville"
+          src="https://www.google.com/maps?q=28+Palm+Street+Deeragun+QLD+4818&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATERING -->
+  <section class="section" id="catering">
+    <div class="container catering-inner">
+      <div class="catering-text">
+        <h2 class="section-title">Catering &amp; Functions</h2>
+        <p>Feeding a crowd? Our food vans bring real American BBQ straight to your event — birthdays, weddings, work functions, markets and game days, anywhere across North Queensland.</p>
+        <ul class="ticks">
+          <li>Two fully-equipped mobile food vans</li>
+          <li>Tailored packages for any group size</li>
+          <li>Crowd-favourite BBQ platters &amp; sides</li>
+          <li>Easy booking — just give us a call</li>
+        </ul>
+        <a href="tel:+61747533778" class="btn btn-primary">Enquire about catering</a>
+      </div>
+      <div class="catering-card">
+        <div class="catering-emoji">🍖🌭🍗</div>
+        <p class="catering-quote">"Best BBQ in Townsville — the brisket melts in your mouth."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-flame">🔥</span>
+        <strong> Smokin' &amp; Grillin' Townsville</strong>
+        <p>Authentic American BBQ · Deeragun &amp; Hermit Park, QLD</p>
+      </div>
+      <div class="footer-links">
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#story">Our Story</a>
+        <a href="#locations">Locations</a>
+        <a href="#catering">Catering</a>
+        <a href="tel:+61747533778">Call</a>
+        <a href="https://www.ubereats.com/au/store/smokin-&-grillin/pS6dasFZUQuLvFvU0u4fCQ" target="_blank" rel="noopener">Order</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/AmericanBBQTownsville/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/smokinandgrillin_tsv/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <p class="footer-fine">© <span id="year"></span> Smokin' &amp; Grillin' Townsville. All rights reserved.</p>
+  </footer>
+
+  <!-- Mobile sticky order bar -->
+  <div class="mobile-order-bar">
+    <a href="tel:+61747533778" class="btn btn-ghost">📞 Call</a>
+    <a href="https://www.ubereats.com/au/store/smokin-&-grillin/pS6dasFZUQuLvFvU0u4fCQ" target="_blank" rel="noopener" class="btn btn-primary">🛒 Order Online</a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
