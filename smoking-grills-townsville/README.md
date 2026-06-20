@@ -1,21 +1,20 @@
 # Smokin' & Grillin' Townsville — Redesigned Website (Proposal)
 
-A conversion-focused landing page concept for **Smokin' & Grillin' Townsville**
-(American BBQ, Deeragun QLD). Built as a self-contained static site — no build
-step, no dependencies — so it can be deployed anywhere (Netlify, Vercel, GitHub
-Pages, or any web host) in minutes.
+A conversion-focused website concept for **Smokin' & Grillin' Townsville**
+(American BBQ — Deeragun & Hermit Park, plus mobile food vans). Built as a
+self-contained static site — no build step, no dependencies — so it can be
+deployed anywhere (Netlify, Vercel, GitHub Pages, or any web host) in minutes.
 
 > This lives in its own folder and is completely independent from the
 > `pixeldomination` app in the rest of the repo.
 
 ## How to view it
 
-Just open `index.html` in a browser. To serve it locally:
+Open `index.html` in a browser, or serve it locally:
 
 ```bash
 cd smoking-grills-townsville
-python3 -m http.server 8000
-# then open http://localhost:8000
+python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
 ## Files
@@ -25,46 +24,40 @@ python3 -m http.server 8000
 | `index.html` | The full single-page site |
 | `styles.css` | All styling (mobile-first, responsive) |
 | `app.js` | Mobile menu, live "Open now" status, footer year |
+| `images/` | Drop real photos here — see `images/README.md` |
 
-## What this redesign improves (to help them sell more)
+## 📸 Adding real photos (no coding needed)
 
-The goal is to remove friction between a hungry visitor and a placed order.
+The site is **plug-and-play with photos**. Drop correctly-named `.jpg` files into
+`images/` and they appear automatically; until then, branded placeholders show so
+nothing looks broken. Full list of file names is in **`images/README.md`**.
 
-1. **Order CTA is everywhere.** Sticky header button, hero buttons, a dedicated
-   order section, and a fixed bottom "Order" bar on mobile — a customer is never
-   more than one tap from ordering.
-2. **Click-to-call & click-to-order.** Phone number is a real `tel:` link;
-   Uber Eats links open ordering directly. Great for mobile, where most food
-   searches happen.
-3. **Menu with prices up front.** Signature items, combos and loaded chips are
-   shown with prices and appetising descriptions, with a "Most Popular" highlight
-   to steer choice.
-4. **Mobile-first & fast.** No frameworks or heavy images = instant load, which
-   directly improves conversion and Google ranking.
-5. **Local SEO built in.** `Restaurant` structured data (schema.org) with hours,
-   phone, address and cuisine, plus Open Graph tags for nice link previews when
-   shared on Facebook/Instagram.
-6. **"Open now" indicator.** Live status based on trading hours builds trust and
-   urgency.
-7. **Catering section.** A higher-margin revenue stream given its own clear CTA.
-8. **Trust signals & directions.** Embedded map, social links, and a
-   "Get Directions" button reduce drop-off.
+Photos must come from the restaurant (their phone / Facebook / Instagram) — they
+can't be scraped automatically and they're the owner's copyright.
 
-## ⚠️ Please verify before going live
+## What this redesign does to help them sell more
 
-Sources online were inconsistent, so confirm these details with the owner:
+1. **Order CTA everywhere** — sticky header, hero, dedicated section, fixed mobile
+   bottom bar. Never more than one tap from ordering.
+2. **Click-to-call & click-to-order** — real `tel:` link + direct online ordering.
+3. **Menu with photos & prices** — appetising cards with a "Most Popular" highlight.
+4. **Photo gallery** — show off the food and the vans.
+5. **Our Story** — the 8-year journey from one food van builds trust & connection.
+6. **Multiple locations** — Deeragun shop, Hermit Park shop, and mobile food vans,
+   each with its own hours, directions and order button.
+7. **Catering section** — a higher-margin revenue stream with its own CTA.
+8. **Mobile-first & fast** — no frameworks = instant load, better Google ranking.
+9. **Local SEO built in** — schema.org `Restaurant` data + Open Graph tags.
+10. **"Open now" indicator** — live status builds trust and urgency.
 
-- **Address / hours.** Some listings show Hermit Park (192 Charters Towers Rd,
-  Tue–Sun 3–8pm); others show Woodlands Shopping Village, 28 Palm St, Deeragun
-  (Tue–Sat 5–8:30pm). I used the **Deeragun** details — update if needed
-  (in `index.html`, the structured-data block, the Visit section, and `app.js`).
+## ⚠️ Please confirm before going live
+
+Public listings were inconsistent, so confirm these with the owner:
+
+- **Locations & hours.** I've shown **two shops** — Deeragun (28 Palm St,
+  Tue–Sat 5–8:30pm) and Hermit Park (192 Charters Towers Rd, Tue–Sun 3–8pm) —
+  plus the mobile vans. Confirm which are currently trading and their exact hours.
 - **Prices** are a guide from public listings — confirm against the live menu.
-- **Uber Eats link** should be replaced with the exact official store URL.
-- **Photos.** Replace the emoji/gradient placeholders with real food photography
-  for the biggest impact on appetite appeal and conversions.
-
-## Suggested next steps
-
-- Add real food photos (hero background + a few menu shots).
-- Add a Google Reviews widget or 2–3 real testimonials.
-- Hook up a proper online-ordering provider if they want commission-free orders.
+- **Phone.** Same number shown for both shops — add a second number if needed.
+- **Online ordering links** — replace with the exact official store URLs.
+- **Photos** — the single biggest win for appetite appeal and conversions.
